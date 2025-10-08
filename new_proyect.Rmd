@@ -1,0 +1,26 @@
+
+Vamos a iniciar conectando GIT con mi R
+
+```{r}
+system('git config --global user.name "verchilii"')
+system('git config --global user.email "marcsverchili@gmail.com"')
+system('git --version')
+```
+
+Comprobamos que esta todo correcto 
+
+```{r}
+system('git config --global user.name')
+
+# Comprobar user.email
+system('git config --global user.email')
+```
+
+crear proyecto
+
+
+```{r}
+system("git init")
+system("git remote add origin https://github.com/verchilii/mi-primer-proyecto-para-analisi-de-datos.git")
+
+```
